@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Company Job Scraper for Hireable
+Company Job Scraper for Hireable 
 
 Scrapes job listings from company career pages and outputs structured job data.
 
