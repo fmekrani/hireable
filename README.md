@@ -10,7 +10,7 @@ A modern, AI-powered job readiness analysis platform that helps professionals as
 - **AI Recommendations**: Personalized improvement suggestions
 - **User Dashboard**: Track your analysis history and progress
 - **Secure Authentication**: Email/password and OAuth (Google, GitHub)
-- **Multi-User Support**: Complete data isolation with Row Level Security
+- **Multi-User Support**: Complete data isolation with Row-Level Security
 
 ## 🛠️ Tech Stack
 
