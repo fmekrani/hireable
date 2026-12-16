@@ -232,7 +232,7 @@ python3 scripts/predict.py '{"features": [...]}'
 ### Test Auth Flow
 1. Visit `/auth/signup` and create an account
 2. Verify email (or skip if email confirmation is disabled)
-3. Login with credentials
+3. Log in with credentials
 4. Access `/dashboard` to verify auth middleware
 
 ### Integration Test Suite (Resume Scraper)
@@ -311,7 +311,7 @@ Response shape:
 { "resume_id": "uuid" }
 ```
 
-This endpoint verifies ownership, downloads from Supabase Storage bucket `resumes`, extracts full text, normalizes skills using the same canonical logic as job scraping, and stores `raw_text` + `parsed_data`.
+This endpoint verifies ownership, downloads from the Supabase Storage bucket `resumes`, extracts full text, normalizes skills using the same canonical logic as job scraping, and stores `raw_text` + `parsed_data`.
 
 ## 🚀 Deployment
 
@@ -321,7 +321,7 @@ npm run build
 vercel deploy
 ```
 
-Make sure to set environment variables in Vercel dashboard.
+Set environment variables in the Vercel dashboard.
 
 ## 📝 Development Notes
 
@@ -335,7 +335,7 @@ Make sure to set environment variables in Vercel dashboard.
 Contributions are welcome! Please follow these steps:
 
 1. Create a feature branch: `git checkout -b feature/your-feature`
-2. Commit changes: `git commit -am 'Add feature'`
+2. Commit changes: `git commit -am 'Add feature. ''
 3. Push to branch: `git push origin feature/your-feature`
 4. Open a pull request
 
